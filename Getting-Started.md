@@ -1,7 +1,17 @@
 Contech consists of two main components: instrumentation and analysis.  The instrumentation side relies on LLVM to compile programs that will generate task graphs for later analysis.  The analysis components can use any C++11 enabled compiler.
 
+After checking out the git repository for Contech, you will need to install LLVM, if you are going to instrument any programs and collect new task graphs.  A limited repository of task graphs is available upon request.  Contech's tools and libraries should all build using the provided Makefile.
+
 LLVM for Contech: (tested with LLVM 3.2, 3.3,[3.3 + OpenMP](http://clang-omp.github.io/), and 3.4)  LLVM 3.2 is the most extensively tested version.  There are also known issues when using 3.4.  We recommend using LLVM 3.2 at this time.
 
 Contech requires that LLVM is built with LTO support - see [LLVM Gold Plugin](http://llvm.org/docs/GoldPlugin.html)
 
-We further note that your build may require setting CC and CXX, to gcc and g++ respectively, before running configure.
+We further note that your build may require setting CC and CXX, to gcc and g++ respectively, before running configure.  Our practice is to create a build subdirectory of the llvm location.  Finally, the git repository contains the Contech pass for LLVM, which will need to be included in the LLVM source.  The simplest procedure is symlink contech/llvm/lib/Transforms/Contech to the $LLVM_SRC/lib/Transforms/Contech and modify $LLVM_SRC/lib/Transforms/Makefile to include Contech.
+
+Then run configure from the LLVM build subdirectory.  An example configure line follows:
+> ../configure --with-binutils-include=/net/tinker/brailing/gcc/binutils-2.22/include/ --prefix=/net/tinker/local --enable-optimized --enable-cxx11
+
+Three environment variables are used by parts of the Contech framework:
+* CONTECH_HOME - Root of Contech respository
+* CONTECH_LLVM_HOME - Install location for LLVM (same as prefix provided to LLVM's configure), specifically needed to locate the Contech LLVM pass as part of the wrapper compiler script
+* PARSEC_HOME - Directory where the Parsec benchmark is located, required for build_parsec and run_parsec scripts
