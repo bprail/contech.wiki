@@ -7,8 +7,8 @@ The core class is a Task.  This class has several methods for accessing its data
 * Start and end timestamps (note these are not adjusted for instrumentation overhead)
 
 There are also three types of IDs, which are used to define partitions and sequences on the set of tasks in the task graph.
-1. TaskID - 64bit value uniquely identifying every task in the graph
-1. ContextID - 32bit value identifying a software context (thread, work item, etc) that executed this task
-1. SequenceID - 32bit value giving an order to the tasks that have the same ContextID
+* TaskID - 64bit value uniquely identifying every task in the graph
+* ContextID - 32bit value identifying a software context (thread, work item, etc) that executed this task
+* SequenceID - 32bit value giving an order to the tasks that have the same ContextID
 
 For most analysis, these types are sufficient.  There is partial support for identifying the source code location and assembly instructions that correspond to a basic block.  There is planned support for associating type information with malloc / new actions.
