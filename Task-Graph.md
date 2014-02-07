@@ -1,0 +1,3 @@
+A task graph represents a parallel program's execution.  It is primarily distinguished from a standard trace by including dependency information.  Rather than view a program as independent streams of instructions, the task graph presents discrete tasks that have dependencies to take in to account before it can be executed.
+
+A task graph is a set of tasks and directed edges.  Each task has a type: create, join, sync, barrier, and work.  Each task additionally contains a set (possibly empty) of actions - basic blocks and memory accesses.
