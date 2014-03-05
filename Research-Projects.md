@@ -1,0 +1,4 @@
+These are projects to support or extend various parts of Contech.  In general, they are targeted as a project for a masters student.
+* System Simulator Integration
+* Streaming Compression
+* Verification of OpenMP Support
