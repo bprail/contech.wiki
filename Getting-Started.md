@@ -1,4 +1,4 @@
-Contech consists of two main components: instrumentation and analysis.  The instrumentation side relies on LLVM to compile programs that will generate task graphs for later analysis.  The analysis components can use any C++11 enabled compiler.
+Contech consists of two main components: instrumentation and analysis.  The instrumentation side relies on LLVM to compile programs that will generate task graphs for later analysis.  The analysis components can use any C++11 enabled compiler (e.g. [gcc 4.7 or later](http://gcc.gnu.org/projects/cxx0x.html)).
 
 After checking out the git repository for Contech, you will need to install LLVM, if you are going to instrument any programs and collect new task graphs.  A limited repository of task graphs is available upon request.  Contech's tools and libraries should all build using the provided Makefile.
 
