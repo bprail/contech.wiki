@@ -4,6 +4,7 @@ A task graph is a set of tasks and directed edges.  Each task has a type: create
 
 File Format (task graph version 4314+):
 `Version Number (4 bytes)
+
 Task Graph Index position (8 bytes)
 Task Graph Info structure
 Tasks 1 - N
