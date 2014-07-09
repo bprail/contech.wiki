@@ -2,7 +2,7 @@ Contech consists of two main components: instrumentation and analysis.  The inst
 
 After checking out the git repository for Contech, you will need to install LLVM, if you are going to instrument any programs and collect new task graphs.  A limited repository of task graphs is available upon request.  Contech's tools and libraries should all build using the provided Makefile.
 
-LLVM for Contech: (tested with LLVM 3.2, 3.3,[3.4 + OpenMP](http://clang-omp.github.io/), and 3.4)  LLVM 3.2 is the most extensively tested version.  We recommend using LLVM 3.2 at this time, unless OpenMP support is required, as there are known issues with 3.3 and 3.4.
+LLVM for Contech: (tested with LLVM 3.2, 3.3,[3.4 + OpenMP](http://clang-omp.github.io/), and 3.4)  LLVM 3.2 is the most extensively tested version.  Current work has moved to using LLVM 3.4.
 
 Contech requires that LLVM is built with LTO support - see [LLVM Gold Plugin](http://llvm.org/docs/GoldPlugin.html)
 
