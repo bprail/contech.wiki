@@ -21,4 +21,6 @@ Three environment variables are used by parts of the Contech framework:
 * CONTECH_LLVM_HOME - Install location for LLVM (same as prefix provided to LLVM's configure), specifically needed to locate the Contech LLVM pass as part of the wrapper compiler script
 * PARSEC_HOME - Directory where the Parsec benchmark is located, required for build_parsec and run_parsec scripts
 
+Some of the sample backends depend on the GraphViz library - http://www.graphviz.org/.
+
 Most testing and usage of the Contech framework has been confined to 64-bit x86 C / C++ programs.
