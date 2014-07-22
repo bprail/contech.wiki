@@ -8,6 +8,16 @@ Contech requires that LLVM is built with LTO support - see [LLVM Gold Plugin](ht
 
 We further note that your build may require setting CC and CXX, to gcc and g++ respectively, before running configure.  Our practice is to create a build subdirectory of the llvm location.  Finally, the git repository contains the Contech pass for LLVM, which will need to be included in the LLVM source.  The simplest procedure is symlink contech/llvm/lib/Transforms/Contech to the $LLVM_SRC/lib/Transforms/Contech and modify $LLVM_SRC/lib/Transforms/Makefile to include Contech.  You may also chose to place the LLVM source in the contech/llvm directory.
 
+`% ls -la llvm-3.4/lib/Transforms/
+total 52
+drwxr-sr-x 10 brailing tinker 4096 May 16 21:08 .
+drwxr-sr-x 19 brailing tinker 4096 Dec 24  2013 ..
+-rw-r--r--  1 brailing tinker  213 Jan 27  2013 CMakeLists.txt
+lrwxrwxrwx  1 brailing tinker   57 Feb 21 11:40 Contech -> <full path to CONTECH_HOME>/llvm/lib/Transforms/Contech/
+...
+`
+
+
 Then run configure from the LLVM build subdirectory.  An example configure line follows:
 > ../configure --with-binutils-include=/net/tinker/brailing/gcc/binutils-2.22/include/ --prefix=/net/tinker/local --enable-optimized --enable-cxx11
 Four flags are passed to configure.
