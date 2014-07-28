@@ -4,7 +4,7 @@ After checking out the git repository for Contech, you should build Contech's to
 
 You will need to install LLVM, if you are going to instrument any programs and collect new task graphs.  A limited repository of task graphs is available upon request.  LLVM for Contech: (tested with LLVM 3.2, 3.3,[3.4 + OpenMP](http://clang-omp.github.io/), and 3.4)  LLVM 3.2 is the most extensively tested version.  Current work has moved to using LLVM 3.4.
 
-Contech requires that LLVM is built with LTO support - see [LLVM Gold Plugin](http://llvm.org/docs/GoldPlugin.html)
+Contech requires that LLVM is built with LTO support - see [LLVM Gold Plugin](http://llvm.org/docs/GoldPlugin.html).  To use this support, clang will need to invoke gold instead of ld.
 
 We further note that your build may require setting CC and CXX, to gcc and g++ respectively, before running configure.  Our practice is to create a build subdirectory of the llvm location.  Finally, the git repository contains the Contech pass for LLVM, which will need to be included in the LLVM source.  The simplest procedure is symlink contech/llvm/lib/Transforms/Contech to $LLVM_SRC/lib/Transforms/Contech and modify $LLVM_SRC/lib/Transforms/Makefile to include Contech.  You may also chose to place the LLVM source in the contech/llvm directory.
 
