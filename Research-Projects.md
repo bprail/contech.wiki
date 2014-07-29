@@ -5,4 +5,4 @@ These are projects to support or extend various parts of Contech.  In general, t
 * New Benchmarks
 * Better visualization of Task Graphs
 * Support for Region of Interest (ROI)
-* [Instrumentation in shared object]
+* [[Instrumentation in shared object]]
