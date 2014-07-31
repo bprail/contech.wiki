@@ -2,7 +2,7 @@ These are projects to support or extend various parts of Contech.  In general, t
 * System Simulator Integration
 * Streaming Compression
 * Verification of OpenMP Support
-* New Benchmarks
+* [[New Benchmarks]]
 * Better visualization of Task Graphs
 * Support for Region of Interest (ROI)
 * [[Instrumentation in shared object]]
