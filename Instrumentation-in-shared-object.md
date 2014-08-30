@@ -6,4 +6,7 @@ Second, can shared objects require thread local storage?  The thread local buffe
 
 Third, move the initialization and teardown process for Contech out of the replace main / exit paradigm and instead use routines like, "atexit(*func(void*))".
 
+Quoting about shared objects regarding init and fini routines:
+Instead, libraries should export routines using the __attribute__((constructor)) and __attribute__((destructor)) function attributes.
+
 Only minimal progress has been made with splitting common/runtime/ct_runtime.c into two files.
