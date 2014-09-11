@@ -1,9 +1,0 @@
-These are projects to support or extend various parts of Contech.  In general, they are targeted as a project for a masters student.
-* System Simulator Integration
-* Streaming Compression
-* Verification of OpenMP Support
-* [[New Benchmarks]]
-* Better visualization of Task Graphs
-* Support for Region of Interest (ROI)
-* [[Instrumentation in shared object]]
-* Add iterators for traversing the graph, as well as partitions of the graph
