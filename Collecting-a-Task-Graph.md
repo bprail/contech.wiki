@@ -1,0 +1,1 @@
+Build a program using scripts/contech_wrapper.py as the compiler and linker.  Pass all flags as normal.  An instrumented binary will be produced.  Run this binary.  /tmp/contech_fe -> middle/middle.
