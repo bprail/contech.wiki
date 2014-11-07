@@ -11,6 +11,7 @@ You will need to pass the event trace through middle in order to produce a valid
 
 This process will likely take significantly longer than the execution itself, as it is reconstructing thread interleavings, passing all data through compression libraries, etc.
 
+Here are the environment variables that specifically impact compilation and running instrumented programs:
 * CONTECH_STATE_FILE - State information to maintain across compiler instances for a single build (default: scripts/output/contechStateFile.temp)
 * CONTECH_FE_FILE - Filename for frontend to write event trace into (default: /tmp/contech_fe)
 * CONTECH_FE_LIMIT - Memory limit for frontend to queue thread-local buffers into (default: 90% of free memory)
