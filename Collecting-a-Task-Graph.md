@@ -7,7 +7,7 @@ Contech requires a small amount of information to be passed between instances of
 Having used the script, you will have an instrumented binary (as well as <binary name>_ct.link.bc, which contains all IR files combined together).  Run this binary as you would normally.  It will produce an event trace, default at /tmp/contech_fe (see below).  Several additional messages will be sent to stdout during execution, although a future version may optionally disable them.
 
 You will need to pass the event trace through middle in order to produce a valid task graph.  Middle is executed:
-> middle/middle <event trace> <taskgraph name>
+> middle/middle [event trace] [taskgraph name]
 
 This process will likely take significantly longer than the execution itself, as it is reconstructing thread interleavings, passing all data through compression libraries, etc.
 
