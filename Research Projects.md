@@ -7,3 +7,4 @@ These are projects to support or extend various parts of Contech.  In general, t
 * [[Support for Region of Interest (ROI)]]
 * [[Instrumentation in shared object]]
 * Add iterators for traversing the graph, as well as partitions of the graph
+* Remove unnecessary buffer overflow checks, what is the minimum set?
