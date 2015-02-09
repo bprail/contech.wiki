@@ -1,1 +1,3 @@
 As much as 40% of the bytes in an event trace can be 0s.  A much smaller percentage are 0xff.  There may be a simple compression scheme to reduce the 0s to single bits and increase the size of non-zero fields.  This is trying to reduce the bytes being written to disk, so that more memory is being reused in instrumentation.  Reuse lowers the footprint and can increase cache hit rates.
+
+At 40%, a simple compression of 0s reduces the trace by 28%.
