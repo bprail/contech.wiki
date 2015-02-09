@@ -32,6 +32,7 @@ The following code performs this simple compression at ~350MB/s.
     }
 
 Using this simple compression scheme slows execution.
+
     fluidanimate 3.57x -> 5.96x
     flushtime 5.5s -> 40s (due to not using file cache)
     file is 83% of uncompressed size
