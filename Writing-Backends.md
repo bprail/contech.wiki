@@ -6,4 +6,4 @@ Backends so inheriting from the backend class have four interface routines:
 * initBackend(TaskGraphInfo*) - One time initialization of the backend, including operations on the task graph info (which is valid for the lifetime of the program)
 * resetBackend() - Sets the backend back to a known state without reinvoking the constructor
 * updateBackend(Task*) - Update the backend analysis by examining the provided task, the task pointer is only valid for the duration of the call
-* completeBackend(FILE*, TaskGraphInfo*) - Output known results to the file pointer
+* completeBackend(FILE*, TaskGraphInfo *) - Output known results to the file pointer
