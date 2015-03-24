@@ -8,3 +8,4 @@ These are projects to support or extend various parts of Contech.  In general, t
 * [[Instrumentation in shared object]]
 * Add iterators for traversing the graph, as well as partitions of the graph
 * Remove unnecessary buffer overflow checks, what is the minimum set?
+* Python API For Task Graphs
