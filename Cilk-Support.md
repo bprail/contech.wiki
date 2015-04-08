@@ -1,0 +1,1 @@
+There is a Clang variant with support for Cilk - http://cilkplus.github.io/.  Build and install the compiler.  Then study the IR for common Cilk calls.  Identify the appropriate pieces to hook in to and possible write new instrumentation runtime routines to capture the parallelism.
