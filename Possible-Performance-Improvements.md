@@ -6,4 +6,4 @@ Most benchmarks have low overhead from the instrumentation. Fluidanimate is an e
 0.01 x lock xadd %rsi,__ctGlobalOrderNumber
 7.60 x shl $0x20,%rdx
 
-[StreamingCompression]
+[[StreamingCompression]]
