@@ -1,4 +1,4 @@
-Region of Interest (ROI) is supported in two modes: whole program and reduced events.  The former is the default.  In this mode, the runtime records all of the events of the program, along with a special ROI event to denote when the ROI starts and ends.  These events are retained as part of the task graph, giving the option of modeling the whole program or just the ROI.
+Region of Interest (ROI) is supported in two modes: whole program and reduced events.  The former is the default.  In this mode, the runtime records all of the events of the program, along with a special ROI event to denote when the ROI starts and ends.  These events are retained as part of the task graph, giving the option of modeling the whole program or just the ROI.  The ROI is stored as the following interval [ROI Start Task ID, ROI End Task ID).
 
 In the reduced event mode, Contech also requires that an environment variable, CONTECH_ROI_ENABLE is set (i.e., assigned a value).  Without the environment variable, the whole program is recorded.  Only the roi_begin / end calls are required to record events in an ROI.
 
