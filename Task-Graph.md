@@ -2,9 +2,11 @@ A task graph represents a parallel program's execution.  It is primarily disting
 
 A task graph is a set of tasks and directed edges.  Each task has a type: create, join, sync, barrier, and work.  Each task additionally contains a set (possibly empty) of actions - basic blocks and memory accesses.
 
-File Format (task graph version 4314+):
+File Format (task graph version 4315+):
 Version Number (4 bytes)  
 Task Graph Index position (8 bytes)  
+ROI Start ID (8 bytes)
+ROI End ID (8 bytes)
 Task Graph Info structure  
 Tasks 1 - N  
 Task Graph Index  
