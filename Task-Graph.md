@@ -5,8 +5,8 @@ A task graph is a set of tasks and directed edges.  Each task has a type: create
 File Format (task graph version 4315+):   
 Version Number (4 bytes)  
 Task Graph Index position (8 bytes)  
-ROI Start ID (8 bytes) // Inclusive, the first task in the ROI
-ROI End ID (8 bytes)  // Exclusive, the first task not in the ROI
+ROI Start ID (8 bytes) // Inclusive, the first task in the ROI   
+ROI End ID (8 bytes)  // Exclusive, the first task not in the ROI   
 Task Graph Info structure  
 Tasks 1 - N  
 Task Graph Index  
