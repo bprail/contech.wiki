@@ -1,6 +1,8 @@
-Initial support for only recording events in the Region of Interest (ROI) is based on PARSEC's model of ROI calls (see below).  Contech also requires that an environment variable, CONTECH_ROI_ENABLE is set (i.e., assigned a value).  Without the environment variable, the whole program is recorded.  Only the roi_begin / end calls are required to record events in an ROI.
+Region of Interest (ROI) is supported in two modes: whole program and reduced events.  The former is the default.  In this mode, the runtime records all of the events of the program, along with a special ROI event to denote when the ROI starts and ends.  These events are retained as part of the task graph, giving the option of modeling the whole program or just the ROI.
 
-Initial support tested with PARSEC using `__parsec_bench_begin()`, etc calls.  PARSEC runs ~1% faster and middle layer 5% faster from the reduced events.  Here is the model (based on PARSEC):
+In the reduced event mode, Contech also requires that an environment variable, CONTECH_ROI_ENABLE is set (i.e., assigned a value).  Without the environment variable, the whole program is recorded.  Only the roi_begin / end calls are required to record events in an ROI.
+
+When in the reduced event mode, PARSEC runs ~1% faster and middle layer 5% faster from the reduced events.  Here is the model (based on PARSEC):
 
 * Program start: Record nothing
 * Main: Record everything, especially create thread 0
