@@ -4,9 +4,10 @@ These are projects to support or extend various parts of Contech.  In general, t
 * Verification of OpenMP Support
 * [[New Benchmarks]]
 * Better visualization of Task Graphs
-* [[Support for Region of Interest (ROI)]]
 * [[Instrumentation in shared object]]
 * Add iterators for traversing the graph, as well as partitions of the graph
 * Remove unnecessary buffer overflow checks, what is the minimum set?
 * Python API For Task Graphs
 * [[Cilk Support]]
+* Measuring Probe Effect
+* Converting between architectures via architecture-independence
