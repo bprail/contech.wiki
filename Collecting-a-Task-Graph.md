@@ -1,4 +1,4 @@
-Now that you have built clang and the Contech LLVM pass using [[Getting Started]], these directions will walk through the steps to instrument a program and generate a task graph for use by backend analysis tools.
+Now that you have built clang and the Contech LLVM pass using [[Getting Started Instrumentation]], these directions will walk through the steps to instrument a program and generate a task graph for use by backend analysis tools.
 
 In the Contech repository, is a python script - $CONTECH_HOME/scripts/contech_wrapper.py and contech_wrapper++.py.  This pair of scripts are intended as wrappers for clang and clang++ respectively.  Each script parses the provided arguments in order for each source file to be passed through the Contech LLVM pass.  And detecting when the requested operation is link, at which point the script includes the Contech runtime as part of the link step and adds the -lto flag if not already present.
 
