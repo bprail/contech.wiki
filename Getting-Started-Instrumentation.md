@@ -1,4 +1,4 @@
-You will need to install LLVM, if you are going to instrument any programs and collect new task graphs.  A limited repository of task graphs is available upon request.  LLVM for Contech: (tested with LLVM 3.2, 3.3,[3.4 + OpenMP](http://clang-omp.github.io/), and 3.4)  Current work has moved to using LLVM 3.4 for the experimental support for OpenMP and Cilk.
+You will need to install LLVM to instrument any programs and collect new task graphs.  A limited repository of task graphs is available upon request.  LLVM for Contech: (tested with LLVM 3.2, 3.3,[3.4 + OpenMP](http://clang-omp.github.io/), and 3.4)  Current work has moved to using LLVM 3.4 for the experimental support for OpenMP and Cilk.
 
 Contech requires that LLVM is built with LTO support - see [LLVM Gold Plugin](http://llvm.org/docs/GoldPlugin.html).  To use this support, clang will need to invoke gold instead of ld.   You will need to run make install from `common/eventLib`, which will also require that $CONTECH_LLVM_HOME is set (see below) and [zlib](http://www.zlib.net) to be installed.
 
@@ -15,3 +15,9 @@ Four flags are passed to configure.
 * Prefix if you install in a non-standard directory
 * Optimize the compiler and analysis passes
 * CXX11 required to support C++11 features in the LLVM analysis
+
+Two environment variables are used in Contech's instrumentation and task graph generation:
+* CONTECH_HOME - Root of Contech repository
+* CONTECH_LLVM_HOME - Install location for LLVM (same as prefix provided to LLVM's configure), specifically needed to locate the Contech LLVM pass as part of the wrapper compiler script
+
+After the instrumentation is built, the next step is [[Collecting a Task Graph]].
