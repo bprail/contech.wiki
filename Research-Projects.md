@@ -12,3 +12,4 @@ These are projects to support or extend various parts of Contech.  In general, t
 * Measuring Probe Effect
 * Converting between architectures via architecture-independence
 * Running on a Xeon Phi
+* [[LTO Support]]
