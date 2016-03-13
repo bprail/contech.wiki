@@ -5,7 +5,7 @@ Computer Architecture:
 * [[New Benchmarks]]
 * Converting between architectures via architecture-independence
 * Running on a Xeon Phi
-* Measuring Probe Effect
+* Measuring [[Probe Effect]]
 
 Compilers:
 * Remove unnecessary buffer overflow checks, what is the minimum set?
