@@ -21,3 +21,9 @@ Four flags are passed to configure.
 Two environment variables are used in Contech's instrumentation and task graph generation:
 * CONTECH_HOME - Root of Contech repository
 * CONTECH_LLVM_HOME - Install location for LLVM (same as prefix provided to LLVM's configure), specifically needed to locate the Contech LLVM pass as part of the wrapper compiler script
+
+(Deprecated -- this approach is part of scripts/contech_wrapper.py)
+With using the older pass, you must also use the old compiler script: _scripts/contech_wrapper.py_.  The script follows similar semantics to the guidelines in [[Collecting a Task Graph]], but uses a statefile and additional environment variable.
+
+_Contech requires a small amount of information to be passed between instances of its LLVM pass.  This is known as its statefile.  As long as only one instance of the pass is modifying a specific statefile, there is no issue with using the default location.  It is preferred that the statefile is located as part of the binary's build location and is cleared when rebuilding._
+(End Deprecated)
