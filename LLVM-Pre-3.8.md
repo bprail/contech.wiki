@@ -12,6 +12,7 @@ With the symlink, your lib transforms directory for LLVM may have an entry like 
 
 The symlink approach will only work if you are using a separate build directory.  Then run configure from the LLVM build subdirectory.  An example configure line follows:
 > ../configure --with-binutils-include=/net/tinker/brailing/gcc/binutils-2.22/include/ --prefix=/net/tinker/local --enable-optimized --enable-cxx11
+
 Four flags are passed to configure.
 * binutils is necessary for LTO
 * Prefix if you install in a non-standard directory
