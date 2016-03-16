@@ -11,7 +11,7 @@ Three flags are passed to LLVM's cmake.
 * Optimize the compiler and analysis passes
 * CXX11 required to support C++11 features in the LLVM analysis (Contech uses these features)
 
-After LLVM is built / installed, you can run cmake from `CONTECH_HOME/llvm-contech`.
+After LLVM is built / installed, you can run cmake from `CONTECH_HOME/llvm-contech`.  This will generate a makefile, which will build the pass.  No installation required.
 
 One environment variable is used in Contech's instrumentation and task graph generation:
 * CONTECH_HOME - Root of Contech repository
