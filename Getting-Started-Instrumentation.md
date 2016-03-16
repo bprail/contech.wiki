@@ -1,23 +1,17 @@
-You will need to install LLVM to instrument any programs and collect new task graphs.  A limited repository of task graphs is available upon request.  LLVM for Contech: (tested with LLVM 3.2, 3.3,[3.4 + OpenMP](http://clang-omp.github.io/), and 3.4)  Current work has moved to using LLVM 3.4 for the experimental support for OpenMP and Cilk.  More recently, OpenMP is now in mainline LLVM and Cilk has rebased, therefore this paragraph will be updated shortly (by the end of February).
+You will need to install LLVM to instrument any programs and collect new task graphs.  A limited repository of task graphs is available upon request.  Current work is using LLVM 3.8 (or greater), if you have an older version of LLVM, please see [[LLVM Pre 3.8]].  LLVM 3.9 will require cmake, and so Contech has been updated to this requirement.
 
-For best performance, Contech requires that LLVM is built with LTO support - see [LLVM Gold Plugin](http://llvm.org/docs/GoldPlugin.html).  To use this support, clang will need to invoke gold instead of ld.   You will need to run make install from `common/eventLib`, which will also require that $CONTECH_LLVM_HOME is set (see below) and [zlib](http://www.zlib.net) to be installed.
+For best performance, Contech requires that LLVM is built with LTO support - see [LLVM Gold Plugin](http://llvm.org/docs/GoldPlugin.html).  To use this support, clang will need to invoke gold instead of ld.   You will need [zlib](http://www.zlib.net) to be installed.
 
-We further note that your build may require setting CC and CXX, to gcc and g++ respectively, before running configure.  Our practice is to create a build subdirectory of the llvm location.  Finally, the git repository contains the Contech pass for LLVM, which will need to be included in the LLVM source.  The simplest procedure is symlink contech/llvm/lib/Transforms/Contech to $LLVM_SRC/lib/Transforms/Contech and modify $LLVM_SRC/lib/Transforms/Makefile to include Contech.  You may also chose to place the LLVM source in the contech/llvm directory.
-
-With the symlink, your lib transforms directory for LLVM may have an entry like the following:
-
-`lrwxrwxrwx  1 brailing tinker   57 Feb 21 11:40 Contech -> <full path to CONTECH_HOME>/llvm/lib/Transforms/Contech/`
-
-The symlink approach will only work if you are using a separate build directory.  Then run configure from the LLVM build subdirectory.  An example configure line follows:
-> ../configure --with-binutils-include=/net/tinker/brailing/gcc/binutils-2.22/include/ --prefix=/net/tinker/local --enable-optimized --enable-cxx11
-Four flags are passed to configure.
+We use the following flags when building LLVM.
+`-DLLVM_BINUTILS_INCDIR=~/source/binutils/include/ -DLLVM_ENABLE_CXX1Y=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo ..`
+Three flags are passed to LLVM's cmake.
 * binutils is necessary for LTO
-* Prefix if you install in a non-standard directory
 * Optimize the compiler and analysis passes
-* CXX11 required to support C++11 features in the LLVM analysis
+* CXX11 required to support C++11 features in the LLVM analysis (Contech uses these features)
 
-Two environment variables are used in Contech's instrumentation and task graph generation:
+After LLVM is built / installed, you can run cmake from `CONTECH_HOME/llvm-contech`.
+
+One environment variable is used in Contech's instrumentation and task graph generation:
 * CONTECH_HOME - Root of Contech repository
-* CONTECH_LLVM_HOME - Install location for LLVM (same as prefix provided to LLVM's configure), specifically needed to locate the Contech LLVM pass as part of the wrapper compiler script
 
 After the instrumentation is built, the next step is [[Collecting a Task Graph]].
