@@ -4,7 +4,7 @@ For best performance, Contech requires that LLVM is built with LTO support - see
 
 We use the following flags when building LLVM.
 
-```-DLLVM_BINUTILS_INCDIR=~/source/binutils/include/ -DLLVM_ENABLE_CXX1Y=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo ..```
+```-DLLVM_BINUTILS_INCDIR=~/source/binutils/include/ -DCMAKE_BUILD_TYPE=RelWithDebInfo -DLLVM_ENABLE_CXX1Y=ON```
 
 Three flags are passed to LLVM's cmake.
 * binutils is necessary for LTO
