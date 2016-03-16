@@ -3,7 +3,7 @@ You will need to install LLVM to instrument any programs and collect new task gr
 For best performance, Contech requires that LLVM is built with LTO support - see [LLVM Gold Plugin](http://llvm.org/docs/GoldPlugin.html).  To use this support, clang will need to invoke gold instead of ld.   You will need [zlib](http://www.zlib.net) to be installed.
 
 We use the following flags when building LLVM.
-`-DLLVM_BINUTILS_INCDIR=~/source/binutils/include/ -DLLVM_ENABLE_CXX1Y=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo ..`
+```-DLLVM_BINUTILS_INCDIR=~/source/binutils/include/ -DLLVM_ENABLE_CXX1Y=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo ..```
 Three flags are passed to LLVM's cmake.
 * binutils is necessary for LTO
 * Optimize the compiler and analysis passes
