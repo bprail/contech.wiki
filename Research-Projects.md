@@ -16,6 +16,7 @@ Compilers:
 Software Engineering:
 * Add iterators for traversing the graph, as well as partitions of the graph
 * Python API For Task Graphs
+* [[Program Optimization Suite]]
 
 Theory:
 * [[Streaming Compression]]
