@@ -1,0 +1,1 @@
+This is a proposed research project to develop a backend that will analyze a single task graph for a variety of common performance issues, such as: loop/thread imbalance, lock usage, false sharing, etc.
