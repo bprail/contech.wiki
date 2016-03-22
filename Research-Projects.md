@@ -12,6 +12,7 @@ Compilers:
 * Verification of OpenMP Support
 * [[Cilk Support]]
 * [[LTO Support]]
+* [[Task Scheduler]]
 
 Software Engineering:
 * Add iterators for traversing the graph, as well as partitions of the graph
