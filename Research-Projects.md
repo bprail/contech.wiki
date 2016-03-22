@@ -17,6 +17,7 @@ Compilers:
 Software Engineering:
 * Add iterators for traversing the graph, as well as partitions of the graph
 * Python API For Task Graphs
+* [[Instrumentation in shared object]]
 * [[Program Optimization Suite]]
 
 Theory:
@@ -24,4 +25,3 @@ Theory:
 
 Visualization:
 * Better visualization of Task Graphs
-* [[Instrumentation in shared object]]
