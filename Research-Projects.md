@@ -13,6 +13,7 @@ Compilers:
 * [[Cilk Support]]
 * [[LTO Support]]
 * [[Task Scheduler]]
+* [[Tail Duplication]]
 
 Software Engineering:
 * Add iterators for traversing the graph, as well as partitions of the graph
