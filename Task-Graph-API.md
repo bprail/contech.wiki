@@ -23,4 +23,4 @@ There are two approaches to iterating through the tasks in the graph.  Each task
 * `void resetTaskOrder();` -> Set the position in the order to the beginning (equivalent to `setTaskOrderCurrnet(0:0)`)
 
 The second approach is to explicitly request each task from the graph.  The caution in this approach is that an analysis may need to explicitly test for the dependencies (i.e., edges) between tasks to avoid analyzing them out of order.  This approach is useful for following specific sequences in the graph to the exclusion of others, such as sync tasks or a single Context.
-`Task* getTaskById(TaskId id);` -> Instantiate a Contech::Task with id in the TaskGraph
+* `Task* getTaskById(TaskId id);` -> Instantiate a Contech::Task with id in the TaskGraph
