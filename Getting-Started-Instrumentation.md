@@ -1,4 +1,4 @@
-You will need to install LLVM to instrument any programs and collect new task graphs.  A limited repository of task graphs is available upon request.  Current work is using LLVM 3.8 (or greater), if you have an older version of LLVM, please see [[LLVM Pre 3.8]].  LLVM 3.9 will require cmake, and so Contech has been updated to this requirement.
+You will need to install LLVM to instrument any programs and collect new task graphs.  A limited repository of task graphs is available upon request.  Current work is using LLVM 3.8 (or greater), if you have an older version of LLVM, please see [[LLVM Pre 3.8 Support]].  LLVM 3.9 will require cmake, and so Contech has been updated to this requirement.
 
 For best performance, Contech requires that LLVM is built with LTO support - see [LLVM Gold Plugin](http://llvm.org/docs/GoldPlugin.html).  To use this support, clang will need to invoke gold instead of ld.   You will need [zlib](http://www.zlib.net) to be installed.
 
