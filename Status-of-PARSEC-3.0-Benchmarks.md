@@ -7,6 +7,6 @@ This page summarizes the status for each of the PARSEC 3.0 benchmarks.
 * Splash2x LU - Change run.sh to use splash2x path, not splash2
 * Splash2x Water_nsquared - Can easily exceed available memory of system
 
-Contech uses a near equivalent to the default gcc-pthread config files, except
+Contech uses a near equivalent to the default gcc-pthread config files, except:     
 `export CC="$CONTECH_HOME/scripts/contech_wrapper_par.py"`
 `export CXX="$CONTECH_HOME/scripts/contech_wrapper_par++.py"`
