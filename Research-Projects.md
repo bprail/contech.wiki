@@ -4,7 +4,7 @@ Computer Architecture:
 * System Simulator Integration
 * [[New Benchmarks]]
 * Converting between architectures via architecture-independence
-* Running on a Xeon Phi
+* [[Running on a Xeon Phi]]
 * Measuring [[Probe Effect]]
 
 Compilers:
