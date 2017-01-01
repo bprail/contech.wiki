@@ -12,6 +12,7 @@ Compilers:
 * Verification of OpenMP Support
 * [[Cilk Support]]
 * [[LTO Support]]
+* [[Memory Operation Reduction]]
 * [[Task Scheduler]]
 * [[Tail Duplication]]
 
