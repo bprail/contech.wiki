@@ -6,4 +6,6 @@ Most benchmarks have low overhead from the instrumentation. Fluidanimate is an e
     0.01 x lock xadd %rsi,__ctGlobalOrderNumber
     7.60 x shl x20,%rdx
 
+Could try hashing the address into a limited set of ticket counters?
+
 [[Streaming Compression]]
