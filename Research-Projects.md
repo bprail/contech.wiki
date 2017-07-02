@@ -8,11 +8,9 @@ Computer Architecture:
 * Measuring [[Probe Effect]]
 
 Compilers:
-* Remove unnecessary buffer overflow checks, what is the minimum set?
 * Verification of OpenMP Support
 * [[Cilk Support]]
 * [[LTO Support]]
-* [[Memory Operation Reduction]]
 * [[Task Scheduler]]
 * [[Tail Duplication]]
 
