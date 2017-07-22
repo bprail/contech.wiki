@@ -19,4 +19,4 @@ genCritPath.py combines the outputs from each specified directory into a single 
 
 critPath processes the critpath.bin file and applies the speedups for each configuration to find the overall program speedup, possibly observing the critical path in the taskgraph changing as tasks take different execution times.
 
-plot.py generates a plot of the execution time for each task, color coded for each task's type of bottleneck.
+plot.py generates a plot of the execution time for each task, color coded for each task's type of bottleneck.  Can combine multiple outputs into a single plot with subfigures.
