@@ -21,6 +21,7 @@ Software Engineering:
 * [[Program Optimization Suite]]
 
 Theory:
+* Graph Isomorphism
 * [[Streaming Compression]]
 
 Visualization:
