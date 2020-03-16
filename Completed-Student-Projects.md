@@ -7,4 +7,5 @@ Projects are included if I know about their repository and are ordered with the 
 15-745 Compilers:
 * [Buffer Check Analysis](https://github.com/vanryan/contech/tree/zyz)
 * [Loop Induction Variable Analysis](https://github.com/RiniPatel/contech)
+* [Path Chaining](https://github.com/klasleino/contech)
 
